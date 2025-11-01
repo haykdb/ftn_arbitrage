@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "ftn-arbitrage-bot"
+name = "ftn_arbitrage"
 version = "1.0.0"
 description = "Automated arbitrage trading bot for FTN/USDT on Gate.io and MEXC exchanges"
 authors = ["Hayk Darbinyan"]
@@ -28,8 +28,8 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.black]
 line-length = 100
-target-version = ['py38', 'py39', 'py310', 'py311']
+target-version = ['py310', 'py311', 'py312', 'py313']
 
 [tool.poetry.urls]
-"Bug Tracker" = "https://github.com/yourusername/ftn-arbitrage-bot/issues"
-"Documentation" = "https://github.com/yourusername/ftn-arbitrage-bot/blob/main/README.md"
+"Bug Tracker" = "https://github.com/haykdb/ftn_arbitrage/issues"
+"Documentation" = "https://github.com/haykdb/ftn_arbitrage/blob/main/README.md"
